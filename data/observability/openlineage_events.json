@@ -1,6 +1,6 @@
 {
   "eventType": "COMPLETE",
-  "eventTime": "2026-11-29T06:38:02.353082Z",
+  "eventTime": "2026-11-30T07:18:48.784999Z",
   "producer": "https://github.com/tunguyenn99/generative-analytical-insights",
   "schemaURL": "https://openlineage.io/spec/1-0-5/OpenLineage.json#/$defs/RunEvent",
   "job": {
@@ -44,7 +44,7 @@
       "facets": {
         "dataQualityMetrics": {
           "freshnessHoursLag": -15.0,
-          "anomaliesDetectedCount": 276
+          "anomaliesDetectedCount": 274
         }
       }
     }
