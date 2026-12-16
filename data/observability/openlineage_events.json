@@ -1,6 +1,6 @@
 {
   "eventType": "COMPLETE",
-  "eventTime": "2026-12-15T19:03:18.518189Z",
+  "eventTime": "2026-12-16T11:28:01.546118Z",
   "producer": "https://github.com/tunguyenn99/generative-analytical-insights",
   "schemaURL": "https://openlineage.io/spec/1-0-5/OpenLineage.json#/$defs/RunEvent",
   "job": {
@@ -43,8 +43,8 @@
       "name": "MARTS.mart_daily_revenue",
       "facets": {
         "dataQualityMetrics": {
-          "freshnessHoursLag": -3.0,
-          "anomaliesDetectedCount": 271
+          "freshnessHoursLag": -11.0,
+          "anomaliesDetectedCount": 276
         }
       }
     }
